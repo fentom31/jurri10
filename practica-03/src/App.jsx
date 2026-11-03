@@ -4,15 +4,14 @@ import Category from './Category';
 function App() {
   const [categorias, setCategorias] = useState([]);
 
-  useEffect(function() {
-    fetch('/api/categoria')
-      .then(function(response) {
-        return response.json();
-      })
-      .then(function(data) {
-        setCategorias(data);
-      });
-  }, []);
+useEffect(function() {
+  async function cargar() {
+    const response = await fetch('/api/categoria');
+    const data = await response.json();
+    setCategorias(data);
+  }
+  cargar();
+}, []);
 
   return (
     <div className="app-container">
