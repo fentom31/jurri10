@@ -1,0 +1,47 @@
+.category-container {
+  margin-bottom: 30px;
+  background-color: #555;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.category-container h2 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.movies-row {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  align-items: flex-start
+}
+
+.movie-card {
+  background-color: #e74c3c;
+  color: white;
+  min-width: 200px;
+  max-width: 220px;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.movie-card button {
+  margin-top: 10px;
+  background-color: #900c3f;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.movie-card button:hover {
+  background-color: #581845;
+}
